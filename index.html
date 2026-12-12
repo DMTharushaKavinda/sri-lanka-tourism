@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SERENDIB — Curated Sri Lanka Tourism & Luxury Journeys</title>
+  <meta
+    name="description"
+    content="Discover Sri Lanka's ancient rock fortresses, misty Ceylon tea highlands, golden southern beaches, and wild leopard sanctuaries with curated modern journeys."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="is-loading">
+  <!-- Custom Magnetic Cursor (Desktop) -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true">
+    <span class="cursor-label"></span>
+  </div>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- Cinematic Preloader Curtain -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <div class="preloader__emblem">
+        <svg viewBox="0 0 64 64" width="56" height="56" fill="none">
+          <path
+            class="emblem-stroke"
+            d="M32 6C39 14 44 24 44 35C44 46 38.5 55 32 58C25.5 55 20 46 20 35C20 24 25 14 32 6Z"
+            stroke="currentColor"
+            stroke-width="1.5"
+          />
+          <circle class="emblem-dot" cx="32" cy="34" r="4" fill="currentColor" />
+        </svg>
+      </div>
+      <div class="preloader__brand">SERENDIB</div>
+      <div class="preloader__sub">ආයුබෝවන් · PEARL OF THE INDIAN OCEAN</div>
+      <div class="preloader__meter">
+        <span class="preloader__bar" id="preloaderBar"></span>
+      </div>
+      <div class="preloader__percent" id="preloaderPercent">0%</div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="navbar__container">
+      <a href="#hero" class="brand" aria-label="Serendib Sri Lanka Home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="26" height="26" fill="none">
+            <path
+              d="M16 3C20.5 8 23.5 14 23.5 20.5C23.5 26 20 29.5 16 30.5C12 29.5 8.5 26 8.5 20.5C8.5 14 11.5 8 16 3Z"
+              stroke="currentColor"
+              stroke-width="1.6"
+            />
+            <circle cx="16" cy="20" r="2.2" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="brand__text">
+          <strong>SERENDIB</strong>
+          <small>SRI LANKA</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#destinations" class="nav-link">Destinations</a>
+        <a href="#route-map" class="nav-link">Island Route</a>
+        <a href="#experiences" class="nav-link">Experiences</a>
+        <a href="#seasons" class="nav-link">Seasons</a>
+        <a href="#planner" class="nav-link">Trip Planner</a>
+      </nav>
+
+      <div class="navbar__actions">
+        <button class="btn btn--ghost btn--sm magnetic" data-scroll-to="#planner">
+          <span>Craft Journey</span>
+        </button>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer__content">
+      <p class="mobile-drawer__eyebrow">ආයුබෝවන් · WELCOME TO CEYLON</p>
+      <a href="#destinations" class="mobile-drawer__link">Destinations</a>
+      <a href="#route-map" class="mobile-drawer__link">Island Route</a>
+      <a href="#experiences" class="mobile-drawer__link">Curated Experiences</a>
+      <a href="#seasons" class="mobile-drawer__link">Best Seasons</a>
+      <a href="#planner" class="mobile-drawer__link">Plan Your Trip</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero__media">
+        <img
+          src="assets/images/hero-sigiriya.jpg"
+          alt="Sigiriya Lion Rock Fortress rising above misty emerald jungle at golden sunrise"
+          class="hero__img"
+          id="heroParallaxImg"
+        />
+        <div class="hero__overlay"></div>
+        <canvas class="hero__particles" id="heroParticles" aria-hidden="true"></canvas>
+      </div>
+
+      <div class="hero__content container">
+        <div class="hero__badge reveal-up" style="--delay: 0.1s">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>AYUBOWAN · ISLAND OF SERENDIPITY · 7.8731° N, 80.7718° E</span>
+        </div>
+
+        <h1 class="hero__title">
+          <span class="split-line"><span>Where Ancient Stone</span></span>
+          <span class="split-line"><span>Meets <em>Emerald Mist</em></span></span>
+        </h1>
+
+        <p class="hero__subtitle reveal-up" style="--delay: 0.35s">
+          From 5th-century sky citadels and velvet Ceylon tea highlands to wild leopard
+          sanctuaries and golden Indian Ocean coves — experience Sri Lanka in effortless modern style.
+        </p>
+
+        <div class="hero__cta reveal-up" style="--delay: 0.45s">
+          <a href="#destinations" class="btn btn--primary magnetic" data-cursor="Explore">
+            <span>Explore Destinations</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </a>
+          <a href="#route-map" class="btn btn--glass magnetic" data-cursor="Route">
+            <span>Interactive Island Map</span>
+          </a>
+        </div>
+
+        <div class="hero__stats reveal-up" style="--delay: 0.55s">
+          <div class="stat-pill">
+            <strong class="counter" data-target="8">0</strong>
+            <span>UNESCO Heritage Sites</span>
+          </div>
+          <div class="stat-pill">
+            <strong class="counter" data-target="1340" data-suffix="km">0</strong>
+            <span>Tropical Coastline</span>
+          </div>
+          <div class="stat-pill">
+            <strong class="counter" data-target="26">0</strong>
+            <span>National Parks</span>
+          </div>
+          <div class="stat-pill">
+            <strong class="counter" data-target="2500" data-suffix="+">0</strong>
+            <span>Years of Living History</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#marquee" class="hero__scroll-cue" aria-label="Scroll down">
+        <span class="scroll-cue__mouse">
+          <span class="scroll-cue__wheel"></span>
+        </span>
+        <span class="scroll-cue__text">Scroll to Discover</span>
+      </a>
+    </section>
+
+    <!-- Infinite Editorial Marquee -->
+    <section class="marquee" id="marquee" aria-label="Sri Lanka Highlights">
+      <div class="marquee__track">
+        <div class="marquee__group">
+          <span>SIGIRIYA SKY CITADEL</span><span class="sep">✦</span>
+          <span>ආයුබෝවන් · AYUBOWAN</span><span class="sep">✦</span>
+          <span>ELLA CLOUD HIGHLANDS</span><span class="sep">✦</span>
+          <span>YALA WILD SAFARI</span><span class="sep">✦</span>
+          <span>MIRISSA TURQUOISE BAYS</span><span class="sep">✦</span>
+          <span>GALLE DUTCH FORT</span><span class="sep">✦</span>
+          <span>CEYLON TEA ESTATES</span><span class="sep">✦</span>
+        </div>
+        <div class="marquee__group" aria-hidden="true">
+          <span>SIGIRIYA SKY CITADEL</span><span class="sep">✦</span>
+          <span>ආයුබෝවන් · AYUBOWAN</span><span class="sep">✦</span>
+          <span>ELLA CLOUD HIGHLANDS</span><span class="sep">✦</span>
+          <span>YALA WILD SAFARI</span><span class="sep">✦</span>
+          <span>MIRISSA TURQUOISE BAYS</span><span class="sep">✦</span>
+          <span>GALLE DUTCH FORT</span><span class="sep">✦</span>
+          <span>CEYLON TEA ESTATES</span><span class="sep">✦</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Curated Destinations Grid -->
+    <section class="section section--ivory" id="destinations">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div class="section-header__left">
+            <span class="eyebrow">01 / ICONIC REGIONS</span>
+            <h2 class="section-title">Six Worlds on One <em>Emerald Island</em></h2>
+          </div>
+          <p class="section-header__desc">
+            Filter across ancient kingdoms, misty mountains, untouched wildlife reserves, and
+            sun-warmed southern shores. Click any destination to inspect curated travel notes.
+          </p>
+        </div>
+
+        <!-- Filter Tabs with Animated Active Pill -->
+        <div class="filter-bar reveal-up" role="tablist" aria-label="Filter destinations by category">
+          <button class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">
+            All Regions
+          </button>
+          <button class="filter-btn" data-filter="heritage" role="tab" aria-selected="false">
+            Heritage &amp; Culture
+          </button>
+          <button class="filter-btn" data-filter="highlands" role="tab" aria-selected="false">
+            Tea Highlands
+          </button>
+          <button class="filter-btn" data-filter="coast" role="tab" aria-selected="false">
+            Coastal Bays
+          </button>
+          <button class="filter-btn" data-filter="wildlife" role="tab" aria-selected="false">
+            Wild Safari
+          </button>
+        </div>
+
+        <div class="destinations-grid" id="destinationsGrid">
+          <!-- Cards populated / enhanced with interactive tilt & modal triggers -->
+          <article
+            class="dest-card dest-card--featured tilt-card reveal-up"
+            data-category="heritage"
+            data-id="sigiriya"
+            data-cursor="Inspect"
+          >
+            <div class="dest-card__media">
+              <img
+                src="assets/images/hero-sigiriya.jpg"
+                alt="Sigiriya Lion Rock Fortress at sunrise"
+                loading="lazy"
+              />
+              <span class="dest-card__tag">Heritage · Cultural Triangle</span>
+            </div>
+            <div class="dest-card__body">
+              <div class="dest-card__meta">
+                <span>Matale District</span>
+                <span>•</span>
+                <span>Best: Jan – Apr</span>
+              </div>
+              <h3>Sigiriya Lion Rock</h3>
+              <p>
+                Ascend 1,200 stone steps past mirror walls and frescoes to King Kashyapa’s
+                5th-century sky palace floating 200m above emerald forest.
+              </p>
+              <button class="dest-card__link" type="button">
+                <span>Explore Guide</span>
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <article
+            class="dest-card tilt-card reveal-up"
+            data-category="highlands"
+            data-id="ella"
+            data-cursor="Inspect"
+          >
+            <div class="dest-card__media">
+              <img
+                src="assets/images/ella-bridge.jpg"
+                alt="Blue train crossing Nine Arch Bridge in Ella"
+                loading="lazy"
+              />
+              <span class="dest-card__tag">Highlands · Scenic Rail</span>
+            </div>
+            <div class="dest-card__body">
+              <div class="dest-card__meta">
+                <span>Badulla Highlands</span>
+                <span>•</span>
+                <span>1,041m Elevation</span>
+              </div>
+              <h3>Ella &amp; Nine Arch Bridge</h3>
+              <p>
+                Ride the iconic sapphire highland train across misty stone viaducts, cloud
+                forest ridges, and cascading Ravana waterfalls.
+              </p>
+              <button class="dest-card__link" type="button">
+                <span>Explore Guide</span>
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <article
+            class="dest-card tilt-card reveal-up"
+            data-category="coast"
+            data-id="mirissa"
+            data-cursor="Inspect"
+          >
+            <div class="dest-card__media">
+              <img
+                src="assets/images/mirissa-coast.jpg"
+                alt="Mirissa Coconut Tree Hill overlooking turquoise ocean bay"
+                loading="lazy"
+              />
+              <span class="dest-card__tag">Coastline · South Coast</span>
+            </div>
+            <div class="dest-card__body">
+              <div class="dest-card__meta">
+                <span>Southern Province</span>
+                <span>•</span>
+                <span>Blue Whale Waters</span>
+              </div>
+              <h3>Mirissa Golden Crescent</h3>
+              <p>
+                Swaying palm headlands, glassy surf breaks, and dawn expeditions alongside
+                migrating blue whales in the deep Indian Ocean.
+              </p>
+              <button class="dest-card__link" type="button">
+                <span>Explore Guide</span>
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <article
+            class="dest-card tilt-card reveal-up"
+            data-category="wildlife"
+            data-id="yala"
+            data-cursor="Inspect"
+          >
+            <div class="dest-card__media">
+              <img
+                src="assets/images/yala-leopard.jpg"
+                alt="Sri Lankan leopard on granite rock outcrop in Yala National Park"
+                loading="lazy"
+              />
+              <span class="dest-card__tag">Wildlife · National Park</span>
+            </div>
+            <div class="dest-card__body">
+              <div class="dest-card__meta">
+                <span>Southeast Dry Zone</span>
+                <span>•</span>
+                <span>Highest Leopard Density</span>
+              </div>
+              <h3>Yala Leopard Sanctuary</h3>
+              <p>
+                Track elusive Sri Lankan leopards, sloth bears, and wild elephant herds across
+                sun-drenched lagoons and ancient granite boulders.
+              </p>
+              <button class="dest-card__link" type="button">
+                <span>Explore Guide</span>
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <article
+            class="dest-card tilt-card reveal-up"
+            data-category="highlands"
+            data-id="nuwara-eliya"
+            data-cursor="Inspect"
+          >
+            <div class="dest-card__media">
+              <img
+                src="assets/images/tea-highlands.jpg"
+                alt="Misty terraced Ceylon tea plantations in Nuwara Eliya"
+                loading="lazy"
+              />
+              <span class="dest-card__tag">Highlands · Ceylon Tea</span>
+            </div>
+            <div class="dest-card__body">
+              <div class="dest-card__meta">
+                <span>Central Highlands</span>
+                <span>•</span>
+                <span>1,868m Elevation</span>
+              </div>
+              <h3>Nuwara Eliya Tea Valleys</h3>
+              <p>
+                Wake inside colonial-era planter bungalows amidst rolling velvet tea estates,
+                crisp mountain air, and single-origin silver-tip tastings.
+              </p>
+              <button class="dest-card__link" type="button">
+                <span>Explore Guide</span>
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <article
+            class="dest-card tilt-card reveal-up"
+            data-category="heritage"
+            data-id="galle"
+            data-cursor="Inspect"
+          >
+            <div class="dest-card__media">
+              <img
+                src="assets/images/galle-fort.jpg"
+                alt="Galle Fort lighthouse and ramparts at twilight"
+                loading="lazy"
+              />
+              <span class="dest-card__tag">Heritage &amp; Coast · UNESCO</span>
+            </div>
+            <div class="dest-card__body">
+              <div class="dest-card__meta">
+                <span>Southwest Peninsula</span>
+                <span>•</span>
+                <span>16th-Century Ramparts</span>
+              </div>
+              <h3>Galle Fort Twilight</h3>
+              <p>
+                Stroll lantern-lit cobblestone lanes framed by coral-stone bastions, boutique
+                galleries, spice ateliers, and oceanfront sunsets.
+              </p>
+              <button class="dest-card__link" type="button">
+                <span>Explore Guide</span>
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Animated Island Route Map -->
+    <section class="section section--emerald" id="route-map">
+      <div class="container">
+        <div class="section-header section-header--light reveal-up">
+          <div class="section-header__left">
+            <span class="eyebrow eyebrow--gold">02 / INTERACTIVE ISLAND CIRCUIT</span>
+            <h2 class="section-title">Trace the <em>Classic 10-Day</em> Odyssey</h2>
+          </div>
+          <p class="section-header__desc">
+            Select any stop along the glowing island route to explore travel time, elevation
+            shifts, and signature moments along Sri Lanka’s most celebrated circuit.
+          </p>
+        </div>
+
+        <div class="route-explorer">
+          <!-- Custom SVG Map of Sri Lanka with Animated Path -->
+          <div class="route-map-panel reveal-up">
+            <div class="route-map-panel__header">
+              <span>SERENDIB ROUTE MATRIX</span>
+              <span class="live-badge">
+                <i class="pulse-dot"></i> Interactive Circuit
+              </span>
+            </div>
+
+            <svg
+              class="lanka-svg"
+              viewBox="0 0 420 560"
+              fill="none"
+              role="img"
+              aria-label="Interactive illustrated map of Sri Lanka tourism route"
+            >
+              <defs>
+                <radialGradient id="islandGlow" cx="50%" cy="50%" r="55%">
+                  <stop offset="0%" stop-color="#21685f" stop-opacity="0.45" />
+                  <stop offset="100%" stop-color="#0a1c16" stop-opacity="0.1" />
+                </radialGradient>
+                <linearGradient id="routeStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#f2c47d" />
+                  <stop offset="50%" stop-color="#d4a359" />
+                  <stop offset="100%" stop-color="#6ee7b7" />
+                </linearGradient>
+                <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+                  <feGaussianBlur stdDeviation="5" result="blur" />
+                  <feMerge>
+                    <feMergeNode in="blur" />
+                    <feMergeNode in="SourceGraphic" />
+                  </feMerge>
+                </filter>
+              </defs>
+
+              <!-- Subtle lat/long grid -->
+              <g class="map-grid" opacity="0.16" stroke="#d4a359" stroke-width="0.6" stroke-dasharray="3 5">
+                <line x1="40" y1="120" x2="380" y2="120" />
+                <line x1="40" y1="240" x2="380" y2="240" />
+                <line x1="40" y1="360" x2="380" y2="360" />
+                <line x1="40" y1="480" x2="380" y2="480" />
+                <line x1="120" y1="30" x2="120" y2="530" />
+                <line x1="210" y1="30" x2="210" y2="530" />
+                <line x1="300" y1="30" x2="300" y2="530" />
+              </g>
+
+              <!-- Stylized Sri Lanka Island Silhouette -->
+              <path
+                class="island-silhouette"
+                d="M174 36 C192 28, 212 36, 218 54 C224 72, 240 86, 252 106 C268 134, 286 164, 304 198 C320 228, 338 264, 344 306 C350 348, 342 396, 314 438 C288 476, 250 508, 206 516 C166 522, 134 504, 118 470 C104 440, 102 404, 98 370 C94 334, 92 296, 102 256 C112 214, 120 176, 126 140 C132 104, 144 64, 162 46 Z"
+                fill="url(#islandGlow)"
+                stroke="rgba(212, 163, 89, 0.45)"
+                stroke-width="2"
+              />
+
+              <!-- Decorative Topographic Rings -->
+              <ellipse
+                cx="215"
+                cy="335"
+                rx="64"
+                ry="80"
+                stroke="rgba(244,239,230,0.08)"
+                stroke-width="1"
+              />
+              <ellipse
+                cx="215"
+                cy="335"
+                rx="42"
+                ry="54"
+                stroke="rgba(244,239,230,0.08)"
+                stroke-width="1"
+              />
+
+              <!-- Animated Route Trail -->
+              <path
+                class="route-path-bg"
+                d="M114 368 C134 304, 168 232, 216 196 C230 242, 224 278, 216 312 C238 332, 256 346, 256 364 C284 396, 302 426, 294 452 C248 486, 198 504, 152 492"
+                stroke="rgba(244, 239, 230, 0.18)"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-dasharray="5 6"
+              />
+              <path
+                id="activeRouteLine"
+                class="route-path-active"
+                d="M114 368 C134 304, 168 232, 216 196 C230 242, 224 278, 216 312 C238 332, 256 346, 256 364 C284 396, 302 426, 294 452 C248 486, 198 504, 152 492"
+                stroke="url(#routeStroke)"
+                stroke-width="3.5"
+                stroke-linecap="round"
+                filter="url(#softGlow)"
+              />
+
+              <!-- Interactive Route Nodes -->
+              <g class="map-node is-active" data-stop="0" tabindex="0" role="button" aria-label="Colombo stop">
+                <circle class="node-pulse" cx="114" cy="368" r="14" />
+                <circle class="node-core" cx="114" cy="368" r="6" />
+                <text x="38" y="362">Colombo</text>
+              </g>
+
+              <g class="map-node" data-stop="1" tabindex="0" role="button" aria-label="Sigiriya stop">
+                <circle class="node-pulse" cx="216" cy="196" r="14" />
+                <circle class="node-core" cx="216" cy="196" r="6" />
+                <text x="234" y="192">Sigiriya</text>
+              </g>
+
+              <g class="map-node" data-stop="2" tabindex="0" role="button" aria-label="Kandy stop">
+                <circle class="node-pulse" cx="216" cy="312" r="14" />
+                <circle class="node-core" cx="216" cy="312" r="6" />
+                <text x="148" y="310">Kandy</text>
+              </g>
+
+              <g class="map-node" data-stop="3" tabindex="0" role="button" aria-label="Ella stop">
+                <circle class="node-pulse" cx="256" cy="364" r="14" />
+                <circle class="node-core" cx="256" cy="364" r="6" />
+                <text x="272" y="366">Ella</text>
+              </g>
+
+              <g class="map-node" data-stop="4" tabindex="0" role="button" aria-label="Yala stop">
+                <circle class="node-pulse" cx="294" cy="452" r="14" />
+                <circle class="node-core" cx="294" cy="452" r="6" />
+                <text x="310" y="454">Yala</text>
+              </g>
+
+              <g class="map-node" data-stop="5" tabindex="0" role="button" aria-label="Galle & Mirissa stop">
+                <circle class="node-pulse" cx="152" cy="492" r="14" />
+                <circle class="node-core" cx="152" cy="492" r="6" />
+                <text x="92" y="514">Galle &amp; Mirissa</text>
+              </g>
+            </svg>
+          </div>
+
+          <!-- Dynamic Route Itinerary Card -->
+          <div class="route-details-panel reveal-up">
+            <div class="route-steps-nav" id="routeStepsNav">
+              <button class="route-step-pill is-active" data-stop="0">01 Colombo</button>
+              <button class="route-step-pill" data-stop="1">02 Sigiriya</button>
+              <button class="route-step-pill" data-stop="2">03 Kandy</button>
+              <button class="route-step-pill" data-stop="3">04 Ella</button>
+              <button class="route-step-pill" data-stop="4">05 Yala</button>
+              <button class="route-step-pill" data-stop="5">06 South Coast</button>
+            </div>
+
+            <div class="route-spotlight" id="routeSpotlight">
+              <div class="route-spotlight__media">
+                <img
+                  id="routeStopImage"
+                  src="assets/images/galle-fort.jpg"
+                  alt="Colombo coastal heritage arrival"
+                />
+                <span class="route-day-badge" id="routeStopDay">DAY 01</span>
+              </div>
+
+              <div class="route-spotlight__body">
+                <div class="route-kpis">
+                  <div>
+                    <small>ELEVATION</small>
+                    <strong id="routeStopElev">14m Sea Level</strong>
+                  </div>
+                  <div>
+                    <small>TRAVEL TIME</small>
+                    <strong id="routeStopDrive">45m from BIA</strong>
+                  </div>
+                  <div>
+                    <small>SIGNATURE VIBE</small>
+                    <strong id="routeStopVibe">Coastal Cosmopolitan</strong>
+                  </div>
+                </div>
+
+                <h3 id="routeStopTitle">Colombo — Architectural Arrival</h3>
+                <p id="routeStopDesc">
+                  Begin your island journey amidst Geoffrey Bawa’s tropical modernist villas,
+                  oceanfront Galle Face sunsets, and contemporary Ceylon spice dining.
+                </p>
+
+                <ul class="route-highlights" id="routeStopHighlights">
+                  <li>Private architectural walk through Cinnamon Gardens</li>
+                  <li>Sunset cocktail along the Galle Face Green promenade</li>
+                  <li>Modern Sri Lankan tasting menu with crab &amp; hopper pairings</li>
+                </ul>
+
+                <div class="route-spotlight__footer">
+                  <button class="btn btn--primary btn--sm" id="routeNextBtn" type="button">
+                    Next Stop on Circuit →
+                  </button>
+                  <button
+                    class="btn btn--ghost-light btn--sm"
+                    data-scroll-to="#planner"
+                    type="button"
+                  >
+                    Add Route to Planner
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Curated Experiences Strip -->
+    <section class="section section--ivory" id="experiences">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div class="section-header__left">
+            <span class="eyebrow">03 / SIGNATURE MOMENTS</span>
+            <h2 class="section-title">Beyond Sightseeing: <em>Soulful Ceylon</em></h2>
+          </div>
+          <div class="slider-controls">
+            <button class="icon-btn" id="expPrev" aria-label="Previous experience">←</button>
+            <button class="icon-btn" id="expNext" aria-label="Next experience">→</button>
+          </div>
+        </div>
+
+        <div class="experiences-track" id="experiencesTrack">
+          <article class="exp-card reveal-up">
+            <div class="exp-card__num">01</div>
+            <div class="exp-card__img">
+              <img src="assets/images/ella-bridge.jpg" alt="Highland Rail Observation Car" loading="lazy" />
+            </div>
+            <div class="exp-card__content">
+              <span class="exp-tag">Slow Travel</span>
+              <h3>First-Class Tea Train Through the Clouds</h3>
+              <p>
+                Open-window carriages gliding through emerald valleys from Kandy to Ella, paired
+                with warm masala chai and mountain mist.
+              </p>
+            </div>
+          </article>
+
+          <article class="exp-card reveal-up">
+            <div class="exp-card__num">02</div>
+            <div class="exp-card__img">
+              <img src="assets/images/tea-highlands.jpg" alt="Single-Origin Ceylon Tea Tasting" loading="lazy" />
+            </div>
+            <div class="exp-card__content">
+              <span class="exp-tag">Gastronomy</span>
+              <h3>Private Planter’s Estate Tea Tasting</h3>
+              <p>
+                Walk dawn-lit slopes with a master tea sommelier and sample rare hand-rolled
+                silver tips at 1,800 meters.
+              </p>
+            </div>
+          </article>
+
+          <article class="exp-card reveal-up">
+            <div class="exp-card__num">03</div>
+            <div class="exp-card__img">
+              <img src="assets/images/yala-leopard.jpg" alt="Golden Hour Leopard Safari" loading="lazy" />
+            </div>
+            <div class="exp-card__content">
+              <span class="exp-tag">Expedition</span>
+              <h3>Dawn Tracker Safari in Yala Block I</h3>
+              <p>
+                Private 4x4 game drives led by veteran naturalists before the sun warms the
+                granite outcrops and salt lagoons.
+              </p>
+            </div>
+          </article>
+
+          <article class="exp-card reveal-up">
+            <div class="exp-card__num">04</div>
+            <div class="exp-card__img">
+              <img src="assets/images/mirissa-coast.jpg" alt="Indian Ocean Sunset Catamaran" loading="lazy" />
+            </div>
+            <div class="exp-card__content">
+              <span class="exp-tag">Ocean Wellness</span>
+              <h3>Southern Coast Whale &amp; Reef Sailing</h3>
+              <p>
+                Charter a sleek catamaran off Mirissa and Weligama for blue-whale encounters and
+                lagoon snorkeling.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dual Monsoon Seasonality Guide -->
+    <section class="section section--deep" id="seasons">
+      <div class="container">
+        <div class="season-grid">
+          <div class="season-intro reveal-up">
+            <span class="eyebrow eyebrow--gold">04 / ISLAND WEATHER COMPASS</span>
+            <h2 class="section-title">A Tropical Island <em>Always in Season</em></h2>
+            <p>
+              Sri Lanka’s twin monsoon winds mean sunshine is always waiting on one side of the
+              island. Switch coasts below to see ideal months, ocean clarity, and wildlife peaks.
+            </p>
+
+            <div class="coast-toggle" role="group" aria-label="Select Sri Lanka Coast Season">
+              <button class="coast-btn is-active" data-coast="southwest" type="button">
+                West, South &amp; Hill Country
+              </button>
+              <button class="coast-btn" data-coast="east" type="button">
+                East Coast &amp; Cultural North
+              </button>
+            </div>
+          </div>
+
+          <div class="season-card reveal-up" id="seasonCard">
+            <div class="season-card__top">
+              <div>
+                <small id="seasonRegionLabel">GALLE · MIRISSA · ELLA · YALA</small>
+                <h3 id="seasonWindow">December — April Peak</h3>
+              </div>
+              <span class="season-temp" id="seasonTemp">29°C · Calm Seas</span>
+            </div>
+
+            <div class="month-bars" id="monthBars" aria-label="Monthly sunshine suitability">
+              <!-- Populated dynamically by JS -->
+            </div>
+
+            <div class="season-highlights" id="seasonHighlights">
+              <div class="season-highlight">
+                <strong>Ocean &amp; Whales</strong>
+                <span>Glassy Indian Ocean swells for blue whales off Mirissa &amp; Dondra.</span>
+              </div>
+              <div class="season-highlight">
+                <strong>Highland Trails</strong>
+                <span>Crystal-clear sunrise hikes up Adam’s Peak and Horton Plains.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Custom Trip Planner -->
+    <section class="section section--ivory" id="planner">
+      <div class="container">
+        <div class="planner-shell reveal-up">
+          <div class="planner-form-col">
+            <span class="eyebrow">05 / BESPOKE TRIP BUILDER</span>
+            <h2 class="section-title">Design Your <em>Sri Lanka</em> Story</h2>
+            <p class="planner-lead">
+              Select your preferred travel style, duration, and stops for an instant tailored route
+              estimate crafted by our Colombo concierges.
+            </p>
+
+            <form id="tripPlannerForm" class="planner-form">
+              <div class="form-group">
+                <label>Travel Style</label>
+                <div class="style-chips" id="styleChips">
+                  <button type="button" class="chip is-active" data-style="Luxury Boutique">
+                    Luxury Boutique
+                  </button>
+                  <button type="button" class="chip" data-style="Wild & Adventure">
+                    Wild &amp; Adventure
+                  </button>
+                  <button type="button" class="chip" data-style="Culture & Tea">
+                    Culture &amp; Tea
+                  </button>
+                  <button type="button" class="chip" data-style="Coastal Wellness">
+                    Coastal Wellness
+                  </button>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="daysRange">
+                    Journey Duration: <strong id="daysValue">10 Days</strong>
+                  </label>
+                  <input
+                    type="range"
+                    id="daysRange"
+                    min="5"
+                    max="21"
+                    value="10"
+                    class="range-slider"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="guestsCount">Travelers</label>
+                  <div class="stepper">
+                    <button type="button" id="guestsMinus" aria-label="Decrease guests">−</button>
+                    <span id="guestsValue">2 Guests</span>
+                    <button type="button" id="guestsPlus" aria-label="Increase guests">+</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label>Must-Include Regions</label>
+                <div class="region-checks" id="regionChecks">
+                  <label class="check-pill">
+                    <input type="checkbox" value="Sigiriya" checked />
+                    <span>Sigiriya</span>
+                  </label>
+                  <label class="check-pill">
+                    <input type="checkbox" value="Kandy" checked />
+                    <span>Kandy</span>
+                  </label>
+                  <label class="check-pill">
+                    <input type="checkbox" value="Ella" checked />
+                    <span>Ella</span>
+                  </label>
+                  <label class="check-pill">
+                    <input type="checkbox" value="Yala" />
+                    <span>Yala Safari</span>
+                  </label>
+                  <label class="check-pill">
+                    <input type="checkbox" value="Mirissa" checked />
+                    <span>Mirissa</span>
+                  </label>
+                  <label class="check-pill">
+                    <input type="checkbox" value="Galle Fort" />
+                    <span>Galle Fort</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="travelerName">Your Name</label>
+                  <input type="text" id="travelerName" placeholder="e.g. Kasun Perera" required />
+                </div>
+                <div class="form-group">
+                  <label for="travelerEmail">Email Address</label>
+                  <input
+                    type="email"
+                    id="travelerEmail"
+                    placeholder="you@example.com"
+                    required
+                  />
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--full magnetic">
+                <span>Generate Curated Itinerary Request</span>
+                <span aria-hidden="true">→</span>
+              </button>
+            </form>
+          </div>
+
+          <!-- Live Dynamic Summary Preview -->
+          <aside class="planner-preview" aria-live="polite">
+            <div class="planner-preview__header">
+              <span>LIVE ROUTE BLUEPRINT</span>
+              <span class="preview-badge" id="previewStyleBadge">Luxury Boutique</span>
+            </div>
+
+            <div class="planner-preview__route" id="previewRouteList">
+              <!-- Populated live by JS -->
+            </div>
+
+            <div class="planner-preview__metrics">
+              <div>
+                <small>DURATION</small>
+                <strong id="previewDuration">10 Days / 9 Nights</strong>
+              </div>
+              <div>
+                <small>ESTIMATED CURATED TIER</small>
+                <strong id="previewEstimate">$2,450 / guest</strong>
+              </div>
+            </div>
+
+            <div class="planner-preview__note">
+              Includes private chauffeur-guide, boutique stays, scenic train tickets, and
+              national park permits.
+            </div>
+
+            <div class="planner-confirmation" id="plannerConfirmation" hidden>
+              <div class="confirmation-icon">✓</div>
+              <h4>Ayubowan! Blueprint Received</h4>
+              <p id="confirmationMsg">
+                Our Colombo travel designers have saved your custom Sri Lanka circuit.
+              </p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <div class="brand">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="24" height="24" fill="none">
+              <path
+                d="M16 3C20.5 8 23.5 14 23.5 20.5C23.5 26 20 29.5 16 30.5C12 29.5 8.5 26 8.5 20.5C8.5 14 11.5 8 16 3Z"
+                stroke="currentColor"
+                stroke-width="1.6"
+              />
+              <circle cx="16" cy="20" r="2.2" fill="currentColor" />
+            </svg>
+          </span>
+          <span class="brand__text">
+            <strong>SERENDIB</strong>
+            <small>SRI LANKA</small>
+          </span>
+        </div>
+        <p>
+          Modern editorial journeys across the Pearl of the Indian Ocean — crafted with respect
+          for heritage, wildlife, and local communities.
+        </p>
+      </div>
+
+      <div class="footer__links">
+        <div>
+          <h4>Discover</h4>
+          <a href="#destinations">Iconic Regions</a>
+          <a href="#route-map">10-Day Island Circuit</a>
+          <a href="#experiences">Signature Moments</a>
+        </div>
+        <div>
+          <h4>Plan</h4>
+          <a href="#seasons">Monsoon &amp; Seasons</a>
+          <a href="#planner">Bespoke Trip Builder</a>
+          <a href="#hero">Back to Top</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <span>© 2026 Serendib Curated Sri Lanka. ආයුබෝවන්.</span>
+      <span>Colombo · Kandy · Galle</span>
+    </div>
+  </footer>
+
+  <!-- Interactive Destination Detail Modal -->
+  <div class="modal" id="destModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal__backdrop" id="modalBackdrop"></div>
+    <div class="modal__card">
+      <button class="modal__close" id="modalClose" aria-label="Close destination details">✕</button>
+      <div class="modal__media">
+        <img id="modalImg" src="" alt="" />
+        <span class="modal__tag" id="modalTag"></span>
+      </div>
+      <div class="modal__body">
+        <small id="modalLocation"></small>
+        <h3 id="modalTitle"></h3>
+        <p id="modalDesc"></p>
+        <div class="modal__facts">
+          <div>
+            <small>IDEAL WINDOW</small>
+            <strong id="modalSeason"></strong>
+          </div>
+          <div>
+            <small>RECOMMENDED STAY</small>
+            <strong id="modalStay"></strong>
+          </div>
+          <div>
+            <small>SIGNATURE MOMENT</small>
+            <strong id="modalMoment"></strong>
+          </div>
+        </div>
+        <button class="btn btn--primary" id="modalAddToPlan" type="button">
+          Include in My Trip Blueprint →
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
